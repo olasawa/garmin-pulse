@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Garmin session tokens, if a later stage stores them locally
+garmin_tokens.json
+.garmin_tokens/
